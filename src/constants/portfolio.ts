@@ -16,7 +16,7 @@ export const PROJECT_LINKS = {
   },
   taskMaster: {
     // Easily update the live deployment URL below once hosted
-    liveDemo: 'https://task-management-1-placeholder.onrender.com',
+    liveDemo: 'https://task-management-1-c5j9.onrender.com',
     github: 'https://github.com/istiakAS/task-management',
   },
 } as const;
