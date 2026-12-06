@@ -1,7 +1,7 @@
 export const SOCIAL_LINKS = {
   github: 'https://github.com/istiakAS',
   linkedin: 'https://www.linkedin.com/in/istiakahmmed/',
-  email: 'istiak.ahmmed@engineer.dev',
+  email: 'istiakah32@gmail.com',
 } as const;
 
 export const RESUME_FILE = {
